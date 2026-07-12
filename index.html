@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>잉스코드 건의사항</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="box">
+    <h1>잉스코드 건의사항</h1>
+
+    <input id="submitter" type="text" placeholder="건의자" />
+    <textarea id="suggestions" placeholder="건의사항"></textarea>
+
+    <input id="photo" type="file" accept="image/*" />
+
+    <button id="submitBtn" onclick="submitReport()">전송</button>
+    <p id="loadingText" style="display:none;">전송 중입니다...</p>
+  </main>
+
+  <div class="toast-container">
+    <div id="toast" class="toast">
+      <div class="toast-header">
+        <strong class="toast-title">알림</strong>
+        <button type="button" class="toast-close" onclick="closeToast()">&times;</button>
+      </div>
+      <div class="toast-body" id="toast-message"></div>
+    </div>
+  </div>
+
+  <script src="./app.js?v=1"></script>
+</body>
+</html>
